@@ -1,0 +1,29 @@
+{
+  "name": "Sync main to Gitee",
+  "on": {
+    "push": {
+      "branches": ["main"]
+    }
+  },
+  "permissions": {
+    "contents": "read"
+  },
+  "jobs": {
+    "mirror": {
+      "runs-on": "ubuntu-latest",
+      "steps": [
+        {
+          "name": "Mirror main to Gitee",
+          "uses": "wearerequired/git-mirror-action@v1",
+          "env": {
+            "SSH_PRIVATE_KEY": "${{ secrets.GITEE_SSH_KEY }}"
+          },
+          "with": {
+            "source-repo": "https://github.com/ly2xxx/skynet.git",
+            "destination-repo": "git@gitee.com:victorlee2012vl/skynet.git"
+          }
+        }
+      ]
+    }
+  }
+}
