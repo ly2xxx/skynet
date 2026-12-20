@@ -54,12 +54,14 @@
     revealEls.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
-  // Signup form (demo only — no backend)
+  // Signup form — posts to the Node.js API
   var form = document.getElementById('signupForm');
   var msg = document.getElementById('formMsg');
   var email = document.getElementById('email');
 
   if (form && msg && email) {
+    var button = form.querySelector('button[type="submit"]');
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var value = email.value.trim();
@@ -72,9 +74,39 @@
         return;
       }
 
+      if (button) button.disabled = true;
       msg.style.color = '#a5b4fc';
-      msg.textContent = 'Thanks! Check ' + value + ' for your invite.';
-      form.reset();
+      msg.textContent = 'Saving…';
+
+      fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: value, source: 'landing' })
+      })
+        .then(function (res) {
+          return res.json().then(function (data) {
+            return { ok: res.ok, data: data };
+          });
+        })
+        .then(function (result) {
+          if (!result.ok) throw new Error(result.data.error || 'Request failed');
+
+          if (result.data.duplicate) {
+            msg.style.color = '#a5b4fc';
+            msg.textContent = 'You are already on the list — subscriber #' + result.data.position + '.';
+          } else {
+            msg.style.color = '#6ee7b7';
+            msg.textContent = 'You are in — subscriber #' + result.data.position + '. Check ' + value + ' for your invite.';
+          }
+          form.reset();
+        })
+        .catch(function (err) {
+          msg.style.color = '#fca5a5';
+          msg.textContent = err.message || 'Something went wrong, please try again.';
+        })
+        .then(function () {
+          if (button) button.disabled = false;
+        });
     });
   }
 
