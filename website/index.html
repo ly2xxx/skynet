@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skynet — Autonomous infrastructure for modern teams</title>
+  <meta name="description" content="Skynet turns your deployment pipeline into a self-driving system: AI-assisted planning, automated shipping, and real-time observability in one platform." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234f46e5'/><path d='M30 68V32l40 36V32' stroke='white' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="Skynet home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 100 100" width="26" height="26"><rect width="100" height="100" rx="24" fill="currentColor"/><path d="M30 68V32l40 36V32" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand__name">Skynet</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--ghost" href="#pricing">Sign in</a>
+        <a class="btn btn--primary" href="#cta">Start free</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <span class="eyebrow"><span class="dot"></span>New · Autopilot workflows 2.0</span>
+          <h1>Ship infrastructure at the <span class="grad">speed of thought.</span></h1>
+          <p class="lede">
+            Skynet turns your delivery pipeline into a self-driving system. Plan with AI,
+            ship with guardrails, and watch every service in real time — from one
+            calm, fast control plane.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="#cta">Start free <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost btn--lg" href="#how">See how it works</a>
+          </div>
+          <p class="hero__note">No credit card · 14-day trial · SOC 2 Type II</p>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="window">
+            <div class="window__bar">
+              <span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span>
+              <span class="window__title">skynet · pipeline</span>
+            </div>
+            <div class="window__body">
+              <aside class="mini-nav">
+                <span class="mini-nav__item is-active"></span>
+                <span class="mini-nav__item"></span>
+                <span class="mini-nav__item"></span>
+                <span class="mini-nav__item"></span>
+              </aside>
+              <div class="mini-main">
+                <div class="stat-row">
+                  <div class="stat">
+                    <span class="stat__label">Deploys today</span>
+                    <span class="stat__value">248</span>
+                    <span class="stat__delta">+18%</span>
+                  </div>
+                  <div class="stat">
+                    <span class="stat__label">p95 latency</span>
+                    <span class="stat__value">112<span class="unit">ms</span></span>
+                    <span class="stat__delta">−9%</span>
+                  </div>
+                </div>
+                <div class="chart">
+                  <div class="chart__bars">
+                    <span style="--h:38%"></span><span style="--h:52%"></span><span style="--h:44%"></span>
+                    <span style="--h:66%"></span><span style="--h:58%"></span><span style="--h:78%"></span>
+                    <span style="--h:70%"></span><span style="--h:92%"></span><span style="--h:84%"></span>
+                    <span style="--h:100%"></span><span style="--h:88%"></span><span style="--h:96%"></span>
+                  </div>
+                </div>
+                <div class="pipeline">
+                  <span class="pill pill--ok">build</span>
+                  <span class="pill pill--ok">test</span>
+                  <span class="pill pill--run">deploy</span>
+                  <span class="pill">verify</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="float-card">
+            <span class="float-card__icon">✓</span>
+            <div>
+              <strong>Release verified</strong>
+              <span>0 regressions detected</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container logos">
+        <span class="logos__label">Trusted by teams shipping at</span>
+        <div class="logos__row">
+          <span>Northwind</span><span>Lumen</span><span>Orbital</span><span>Kestrel</span><span>Fathom</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--light">Platform</span>
+          <h2>Everything between code and production</h2>
+          <p>One system of record for builds, environments, and releases — with AI doing the busywork.</p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg>
+            </div>
+            <h3>Autopilot releases</h3>
+            <p>Skynet proposes the safest release plan from your commit graph, then executes it with automatic rollback checkpoints.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h16M8 15l3-4 3 3 5-7"/></svg>
+            </div>
+            <h3>Real-time observability</h3>
+            <p>Traces, logs, and cost signals stream into one timeline, so the cause of a regression is one click away — not an investigation.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Guardrails by default</h3>
+            <p>Policy-as-code enforces approvals, budgets, and blast-radius limits before anything reaches customers.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+            </div>
+            <h3>Unified environments</h3>
+            <p>Spin up ephemeral previews per pull request, seeded with production-shaped data in seconds.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>
+            </div>
+            <h3>Incremental everything</h3>
+            <p>Content-addressed builds and cached artifacts cut pipeline time by up to 70% without any config archaeology.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13A4 4 0 0 1 16 11"/></svg>
+            </div>
+            <h3>Built for teams</h3>
+            <p>Reviewable change history, granular roles, and audit trails that satisfy security reviews the first time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="how">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--light">How it works</span>
+          <h2>Three steps to a self-driving pipeline</h2>
+          <p>Connect your repository and let Skynet take it from there.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Connect</h3>
+            <p>Link GitHub, GitLab, or your existing CI. Skynet maps services, environments, and ownership automatically.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Configure</h3>
+            <p>Describe guardrails in plain language or import policy-as-code. Review the plan before it goes live.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Ship</h3>
+            <p>Merge like you always do. Skynet builds, verifies, deploys, and reports — with a rollback ready at every step.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="metrics">
+      <div class="container metrics__grid">
+        <div class="metric reveal"><strong>70%</strong><span>faster pipelines</span></div>
+        <div class="metric reveal"><strong>99.98%</strong><span>release success rate</span></div>
+        <div class="metric reveal"><strong>4.2M</strong><span>deploys orchestrated</span></div>
+        <div class="metric reveal"><strong>&lt;5 min</strong><span>to first preview env</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonial">
+      <div class="container">
+        <figure class="quote reveal">
+          <blockquote>
+            “We deleted three internal tools the week we adopted Skynet. Releases that took a
+            release manager and a spreadsheet now take a merge — and nobody misses the
+            spreadsheet.”
+          </blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">AR</span>
+            <span>
+              <strong>Alex Rivera</strong>
+              <em>VP Engineering, Northwind</em>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="pricing">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--light">Pricing</span>
+          <h2>Simple plans that scale with you</h2>
+          <p>Start free. Upgrade when your team grows.</p>
+        </header>
+
+        <div class="grid grid--3 pricing">
+          <article class="card plan reveal">
+            <h3>Starter</h3>
+            <p class="plan__price"><span>$0</span>/mo</p>
+            <p class="plan__desc">For side projects and small teams getting started.</p>
+            <ul class="plan__list">
+              <li>3 services</li>
+              <li>Preview environments</li>
+              <li>7-day log retention</li>
+              <li>Community support</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#cta">Get started</a>
+          </article>
+
+          <article class="card plan plan--featured reveal">
+            <span class="plan__badge">Most popular</span>
+            <h3>Team</h3>
+            <p class="plan__price"><span>$24</span>/user/mo</p>
+            <p class="plan__desc">For product teams shipping every day.</p>
+            <ul class="plan__list">
+              <li>Unlimited services</li>
+              <li>Autopilot releases</li>
+              <li>90-day retention</li>
+              <li>SSO &amp; audit logs</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="#cta">Start free trial</a>
+          </article>
+
+          <article class="card plan reveal">
+            <h3>Enterprise</h3>
+            <p class="plan__price"><span>Custom</span></p>
+            <p class="plan__desc">For organizations with compliance needs.</p>
+            <ul class="plan__list">
+              <li>Dedicated infrastructure</li>
+              <li>SCIM provisioning</li>
+              <li>Custom retention</li>
+              <li>99.99% SLA</li>
+              <li>Solutions engineer</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#cta">Talk to sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head reveal">
+          <span class="eyebrow eyebrow--light">FAQ</span>
+          <h2>Questions, answered</h2>
+        </header>
+
+        <div class="faq reveal">
+          <details>
+            <summary>Do I have to migrate off my current CI?</summary>
+            <p>No. Skynet runs alongside existing pipelines. Teams usually start by routing previews and releases through Skynet, then consolidate over time.</p>
+          </details>
+          <details>
+            <summary>How does “autopilot” stay safe?</summary>
+            <p>Every proposal is generated from your commit graph and policy-as-code, then gated by explicit checkpoints. Rollback is one command away and rehearsed automatically.</p>
+          </details>
+          <details>
+            <summary>Where is my data stored?</summary>
+            <p>You choose the region. Artifacts and logs are encrypted at rest and in transit; enterprise plans support dedicated, single-tenant storage.</p>
+          </details>
+          <details>
+            <summary>Can I self-host?</summary>
+            <p>Enterprise customers can run Skynet in their own Kubernetes cluster with a supported Helm chart and air-gapped registry option.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="cta">
+      <div class="container cta__inner reveal">
+        <h2>Put your pipeline on autopilot</h2>
+        <p>Join thousands of engineers who ship more and page less.</p>
+        <form class="cta__form" id="signupForm" novalidate>
+          <label class="sr-only" for="email">Work email</label>
+          <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required />
+          <button class="btn btn--primary btn--lg" type="submit">Start free</button>
+        </form>
+        <p class="cta__msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#top">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 100 100" width="24" height="24"><rect width="100" height="100" rx="24" fill="currentColor"/><path d="M30 68V32l40 36V32" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="brand__name">Skynet</span>
+        </a>
+        <p>Autonomous infrastructure for modern teams.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#top">About</a>
+          <a href="#testimonial">Customers</a>
+          <a href="#cta">Careers</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#top">Privacy</a>
+          <a href="#top">Terms</a>
+          <a href="#top">Security</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Skynet Labs, Inc. All rights reserved.</p>
+      <p>Made for teams who ship.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
