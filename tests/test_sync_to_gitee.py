@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 from typing import Any
 
+import pytest
+
 WORKFLOW_PATH = (
     Path(__file__).resolve().parents[1]
     / ".github"
@@ -95,3 +97,22 @@ def test_workflow_has_no_literal_private_key() -> None:
     for line in text.splitlines():
         if "GITEE_SSH_KEY" in line:
             assert SECRET_EXPRESSION in line
+
+
+def test_load_workflow_rejects_missing_file(tmp_path: Path) -> None:
+    with pytest.raises(AssertionError):
+        _load_workflow(tmp_path / "missing.yml")
+
+
+def test_load_workflow_rejects_empty_file(tmp_path: Path) -> None:
+    path = tmp_path / "empty.yml"
+    path.write_text("", encoding="utf-8")
+    with pytest.raises(AssertionError):
+        _load_workflow(path)
+
+
+def test_load_workflow_rejects_invalid_yaml(tmp_path: Path) -> None:
+    path = tmp_path / "invalid.yml"
+    path.write_text("{ invalid", encoding="utf-8")
+    with pytest.raises(AssertionError):
+        _load_workflow(path)
